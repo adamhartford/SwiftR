@@ -164,4 +164,6 @@ MIT License
 
 ## 🙌 Author
 
-Maintained and modernized by [Ahmed Osman El-Harby](https://github.com/CSAhmedOsman)
+* Created by [Adam Hartford](https://github.com/adamhartford)
+* Maintained by [iceboxi](https://github.com/iceboxi)
+* Modernized by [Ahmed El-Harby](https://github.com/CSAhmedOsman)
